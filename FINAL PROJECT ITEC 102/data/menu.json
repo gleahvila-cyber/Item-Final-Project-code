@@ -1,0 +1,107 @@
+[
+  {
+    "id": "M01",
+    "name": "Chicken Adobo",
+    "category": "Mains",
+    "price": 120.0,
+    "stock": 0
+  },
+  {
+    "id": "M02",
+    "name": "Sinigang na Baboy",
+    "category": "Mains",
+    "price": 150.0,
+    "stock": 14
+  },
+  {
+    "id": "M03",
+    "name": "Kare-kare",
+    "category": "Mains",
+    "price": 180.0,
+    "stock": 32
+  },
+  {
+    "id": "M04",
+    "name": "Fried Chicken",
+    "category": "Mains",
+    "price": 85.0,
+    "stock": 12
+  },
+  {
+    "id": "M06",
+    "name": "Lechon Kawali",
+    "category": "Mains",
+    "price": 160.0,
+    "stock": 15
+  },
+  {
+    "id": "M08",
+    "name": "Crispy Pata",
+    "category": "Mains",
+    "price": 380.0,
+    "stock": 19
+  },
+  {
+    "id": "N01",
+    "name": "Extra Rice",
+    "category": "Side",
+    "price": 20.0,
+    "stock": 23
+  },
+  {
+    "id": "N02",
+    "name": "Garlic Rice",
+    "category": "Side",
+    "price": 55.0,
+    "stock": 28
+  },
+  {
+    "id": "M05",
+    "name": "Bicol Express",
+    "category": "Mains",
+    "price": 120.0,
+    "stock": 14
+  },
+  {
+    "id": "D01",
+    "name": "Iced Cola",
+    "category": "Drinks",
+    "price": 30.0,
+    "stock": 47
+  },
+  {
+    "id": "D03",
+    "name": "Royal",
+    "category": "Drinks",
+    "price": 30.0,
+    "stock": 45
+  },
+  {
+    "id": "D04",
+    "name": "Sprite",
+    "category": "Drinks",
+    "price": 30.0,
+    "stock": 45
+  },
+  {
+    "id": "S01",
+    "name": "Halo-halo",
+    "category": "Dessert",
+    "price": 60.0,
+    "stock": 31
+  },
+  {
+    "id": "E05",
+    "name": "Siomai",
+    "category": "Sides",
+    "price": 25.0,
+    "stock": 0
+  },
+  {
+    "id": "M07",
+    "name": "Tea",
+    "category": "Drinks",
+    "price": 30.0,
+    "stock": 5
+  }
+]

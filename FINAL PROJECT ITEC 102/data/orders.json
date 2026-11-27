@@ -1,0 +1,413 @@
+[
+  {
+    "order_id": "ORD-0001",
+    "date": "2026-11-23 13:04",
+    "customer": "Gleah",
+    "items": [
+      {
+        "id": "M04",
+        "name": "Halo-Halo",
+        "price": 85.0,
+        "qty": 4
+      },
+      {
+        "id": "M08",
+        "name": "Crispy Pata",
+        "price": 380.0,
+        "qty": 2
+      }
+    ],
+    "subtotal": 1100.0,
+    "discount": 110.0,
+    "discount_type": "Promo",
+    "vat": 118.8,
+    "total": 1108.8,
+    "paid": 1500.0,
+    "change": 391.2,
+    "status": "Voided"
+  },
+  {
+    "order_id": "ORD-0002",
+    "date": "2026-11-25 23:50",
+    "customer": "Table 5",
+    "items": [
+      {
+        "id": "M07",
+        "name": "Pancit Canton",
+        "price": 95.0,
+        "qty": 1
+      },
+      {
+        "id": "M09",
+        "name": "Tofu Sisig",
+        "price": 95.0,
+        "qty": 1
+      },
+      {
+        "id": "M04",
+        "name": "Halo-Halo",
+        "price": 85.0,
+        "qty": 2
+      },
+      {
+        "id": "M03",
+        "name": "Garlic Rice",
+        "price": 35.0,
+        "qty": 2
+      }
+    ],
+    "subtotal": 430.0,
+    "discount": 0.0,
+    "discount_type": "None",
+    "vat": 51.6,
+    "total": 481.6,
+    "paid": 1000.0,
+    "change": 518.4,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0003",
+    "date": "2026-11-26 00:00",
+    "customer": "Table 7",
+    "items": [
+      {
+        "id": "M01",
+        "name": "Chicken Adobo",
+        "price": 120.0,
+        "qty": 2
+      },
+      {
+        "id": "M02",
+        "name": "Sinigang na Baboy",
+        "price": 150.0,
+        "qty": 1
+      },
+      {
+        "id": "M04",
+        "name": "Halo-Halo",
+        "price": 85.0,
+        "qty": 2
+      },
+      {
+        "id": "M08",
+        "name": "Crispy Pata",
+        "price": 380.0,
+        "qty": 1
+      }
+    ],
+    "subtotal": 940.0,
+    "discount": 94.0,
+    "discount_type": "Promo",
+    "vat": 101.52,
+    "total": 947.52,
+    "paid": 1000.0,
+    "change": 52.48,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0004",
+    "date": "2026-11-26 00:12",
+    "customer": "Table 5",
+    "items": [
+      {
+        "id": "M011",
+        "name": "Fried Chicken",
+        "price": 105.0,
+        "qty": 5
+      },
+      {
+        "id": "M08",
+        "name": "Crispy Pata",
+        "price": 380.0,
+        "qty": 3
+      },
+      {
+        "id": "M03",
+        "name": "Garlic Rice",
+        "price": 35.0,
+        "qty": 5
+      },
+      {
+        "id": "M05",
+        "name": "Iced Calamansi",
+        "price": 45.0,
+        "qty": 5
+      },
+      {
+        "id": "M04",
+        "name": "Halo-Halo",
+        "price": 85.0,
+        "qty": 5
+      }
+    ],
+    "subtotal": 2490.0,
+    "discount": 498.0,
+    "discount_type": "Senior/PWD",
+    "vat": 239.04,
+    "total": 2231.04,
+    "paid": 2500.0,
+    "change": 268.96,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0005",
+    "date": "2026-11-27 11:23",
+    "customer": "Pink",
+    "items": [
+      {
+        "id": "S01",
+        "name": "Halo-halo",
+        "price": 60.0,
+        "qty": 2
+      },
+      {
+        "id": "M03",
+        "name": "Kare-kare",
+        "price": 180.0,
+        "qty": 1
+      },
+      {
+        "id": "N01",
+        "name": "Extra Rice",
+        "price": 20.0,
+        "qty": 2
+      }
+    ],
+    "subtotal": 340.0,
+    "discount": 0.0,
+    "discount_type": "None",
+    "vat": 40.8,
+    "total": 380.8,
+    "paid": 500.0,
+    "change": 119.2,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0006",
+    "date": "2026-11-27 11:24",
+    "customer": "Wanna",
+    "items": [
+      {
+        "id": "M05",
+        "name": "Bicol Express",
+        "price": 120.0,
+        "qty": 1
+      },
+      {
+        "id": "D01",
+        "name": "Iced Cola",
+        "price": 30.0,
+        "qty": 1
+      }
+    ],
+    "subtotal": 150.0,
+    "discount": 30.0,
+    "discount_type": "Senior/PWD",
+    "vat": 14.4,
+    "total": 134.4,
+    "paid": 200.0,
+    "change": 65.6,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0007",
+    "date": "2026-11-27 11:25",
+    "customer": "Melody",
+    "items": [
+      {
+        "id": "M04",
+        "name": "Fried Chicken",
+        "price": 85.0,
+        "qty": 2
+      },
+      {
+        "id": "N02",
+        "name": "Garlic Rice",
+        "price": 55.0,
+        "qty": 2
+      },
+      {
+        "id": "S01",
+        "name": "Halo-halo",
+        "price": 60.0,
+        "qty": 2
+      }
+    ],
+    "subtotal": 400.0,
+    "discount": 40.0,
+    "discount_type": "Promo",
+    "vat": 43.2,
+    "total": 403.2,
+    "paid": 1000.0,
+    "change": 596.8,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0008",
+    "date": "2026-11-27 14:28",
+    "customer": "wana",
+    "items": [
+      {
+        "id": "D01",
+        "name": "Iced Cola",
+        "price": 30.0,
+        "qty": 2
+      }
+    ],
+    "subtotal": 60.0,
+    "discount": 12.0,
+    "discount_type": "Senior/PWD",
+    "vat": 5.76,
+    "total": 53.76,
+    "paid": 150.0,
+    "change": 96.24,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0009",
+    "date": "2026-11-27 14:35",
+    "customer": "wana",
+    "items": [
+      {
+        "id": "E05",
+        "name": "Siomai",
+        "price": 25.0,
+        "qty": 5
+      }
+    ],
+    "subtotal": 125.0,
+    "discount": 0.0,
+    "discount_type": "None",
+    "vat": 15.0,
+    "total": 140.0,
+    "paid": 150.0,
+    "change": 10.0,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0010",
+    "date": "2026-11-27 14:42",
+    "customer": "wana",
+    "items": [
+      {
+        "id": "M01",
+        "name": "Chicken Adobo",
+        "price": 120.0,
+        "qty": 4
+      }
+    ],
+    "subtotal": 480.0,
+    "discount": 96.0,
+    "discount_type": "Senior/PWD",
+    "vat": 46.08,
+    "total": 430.08,
+    "paid": 500.0,
+    "change": 69.92,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0011",
+    "date": "2026-11-27 15:01",
+    "customer": "wana",
+    "items": [
+      {
+        "id": "M01",
+        "name": "Chicken Adobo",
+        "price": 120.0,
+        "qty": 5
+      }
+    ],
+    "subtotal": 600.0,
+    "discount": 0.0,
+    "discount_type": "None",
+    "vat": 72.0,
+    "total": 672.0,
+    "paid": 1000.0,
+    "change": 328.0,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0012",
+    "date": "2026-11-27 15:03",
+    "customer": "wana",
+    "items": [
+      {
+        "id": "M01",
+        "name": "Chicken Adobo",
+        "price": 120.0,
+        "qty": 4
+      }
+    ],
+    "subtotal": 480.0,
+    "discount": 96.0,
+    "discount_type": "Senior/PWD",
+    "vat": 46.08,
+    "total": 430.08,
+    "paid": 500.0,
+    "change": 69.92,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0013",
+    "date": "2026-11-27 15:09",
+    "customer": "WANA",
+    "items": [
+      {
+        "id": "M01",
+        "name": "Chicken Adobo",
+        "price": 120.0,
+        "qty": 4
+      }
+    ],
+    "subtotal": 480.0,
+    "discount": 96.0,
+    "discount_type": "Senior/PWD",
+    "vat": 46.08,
+    "total": 430.08,
+    "paid": 500.0,
+    "change": 69.92,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0014",
+    "date": "2026-11-27 15:16",
+    "customer": "WANA",
+    "items": [
+      {
+        "id": "M01",
+        "name": "Chicken Adobo",
+        "price": 120.0,
+        "qty": 1
+      }
+    ],
+    "subtotal": 120.0,
+    "discount": 0.0,
+    "discount_type": "None",
+    "vat": 14.4,
+    "total": 134.4,
+    "paid": 150.0,
+    "change": 15.6,
+    "status": "Paid"
+  },
+  {
+    "order_id": "ORD-0015",
+    "date": "2026-11-27 15:22",
+    "customer": "WANA",
+    "items": [
+      {
+        "id": "M01",
+        "name": "Chicken Adobo",
+        "price": 120.0,
+        "qty": 4
+      }
+    ],
+    "subtotal": 480.0,
+    "discount": 96.0,
+    "discount_type": "Senior/PWD",
+    "vat": 46.08,
+    "total": 430.08,
+    "paid": 500.0,
+    "change": 69.92,
+    "status": "Paid"
+  }
+]
